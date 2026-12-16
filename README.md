@@ -48,6 +48,8 @@ A performance- and memory-optimized Python script for the **QGIS Processing Tool
 
 All four individual layers are first computed on a working raster padded by the maximum effect distance (background value outside own polygons and effect zones $= 0.0$) and then clipped exactly to the study area.
 
+![Alternativtext](pfad/zum/bild.png)
+
 ### 1. Forests / Woodlands
 
 Contiguous forest areas (patches) are classified directly by their area in hectares ($\text{ha}$):
