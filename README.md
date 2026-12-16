@@ -48,7 +48,7 @@ A performance- and memory-optimized Python script for the **QGIS Processing Tool
 
 All four individual layers are first computed on a working raster padded by the maximum effect distance (background value outside own polygons and effect zones $= 0.0$) and then clipped exactly to the study area.
 
-![Image Overlay Logic]([pfad/zum/bild.png](https://github.com/rolandgrillmayer-del/WildlifeEcologicalResistanceModel/blob/main/Image_OverlayLogic_eng.jpeg))
+![Image Overlay Logic]([/Image_OverlayLogic_eng.jpeg]
 
 ### 1. Forests / Woodlands
 
