@@ -1,5 +1,5 @@
 # Wildlife Ecological Resistance Model (QGIS Processing Tool)
-
+![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)
 ![QGIS](https://img.shields.io/badge/QGIS-3.x%20%7C%204.x-589632?logo=qgis&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-PyQGIS%20%7C%20GDAL%20%7C%20NumPy-3776AB?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Toolbox-Landschafts--%20%26%20Wildtier%C3%B6kologie-2b5b84)
