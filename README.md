@@ -48,7 +48,7 @@ A performance- and memory-optimized Python script for the **QGIS Processing Tool
 
 All four individual layers are first computed on a working raster padded by the maximum effect distance (background value outside own polygons and effect zones $= 0.0$) and then clipped exactly to the study area.
 
-![Image Overlay Logic](./Image_OverlayLogic_eng.jpeg)
+![Image Overlay Logic](./Image_InputParameter_eng.jpeg)
 
 ### 1. Forests / Woodlands
 
@@ -91,6 +91,8 @@ All unique categories are extracted from the selected **road category field** (e
 All unique class values (`distinct`) from the selected field are extracted and individually assigned resistance values ($0.0\text{–}1.0$) or `NULL` (`NoData`). Areas outside these polygons remain $0.0$ (inactive) in the individual layer.
 
 ### 5. Overlay & Dynamic Mean Calculation
+
+![Image Overlay Logic](./Image_OverlayLogic_eng.jpeg)
 
 For every pixel $(x, y)$ within the study area, the number of actually active individual layers $k \in \{0, 1, 2, 3, 4\}$ is determined first:
 
