@@ -230,3 +230,8 @@ WEINGARTENFLÄCHEN IM ERTRAG INKL. JUNGANLAGEN UND SCHNITTWEINGÄRTEN = 0.4
 * **Maximum Speed:** Keep `Use fast raster-based patching = True` and `Apply 'Repair geometries (Structure)' = False`. When input layers share the target CRS, OGR sources (GeoPackage, Shapefile) are rasterized directly in C++.
 * **Small Woods Buffer ($25\,\text{m}$):** In fast raster mode, the raster resolution should be $\le 25\,\text{m}$ (e.g., $10\,\text{m}$) so that the $25\,\text{m}$ buffer extends across neighboring pixels. At coarser resolutions (e.g., $30\,\text{m}$), the small woods pixels themselves receive the value $0.05$.
 * **Batch & Model Execution:** Using the advanced parameters (`ROAD_MAPPING_JSON`, `LC_MAPPING_JSON`) or a `.txt` parameter file, the tool can also be run completely headless in the QGIS Graphical Modeler or via `qgis_process`.
+
+### License
+
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**, matching QGIS plugin and Processing script licensing requirements. See the [`LICENSE`](LICENSE) file for full terms.
+```
